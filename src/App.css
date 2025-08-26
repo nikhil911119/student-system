@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.heading {
+  border-bottom: 1px solid black;
+}
+
+form button {
+  background-color: rgb(142, 81, 129);
+  font-size: medium;
+  font-weight: normal;
+  padding: 8px 40px;
+  border-radius: 5px;
+  border: 1px solid black;
+}
